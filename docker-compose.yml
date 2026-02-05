@@ -1,0 +1,12 @@
+
+services:
+  shop-react:
+    build: .
+    container_name: shop-react
+    ports:
+      - "8083:80"
+    restart: unless-stopped
+
+
+
+
